@@ -1,0 +1,8 @@
+{
+  "name": "GestionLiberaleApp",
+  "description": "Logiciel de Géstion des soins Infirmiers Vérsion: 1.0.0\nBehlouli Hocine",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
